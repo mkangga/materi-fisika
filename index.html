@@ -1,0 +1,474 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-T">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fisika Kelas 10: Energi & Pemanasan Global</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            scroll-behavior: smooth;
+        }
+        .content-section h2 {
+            font-size: 1.75rem; /* 28px */
+            font-weight: 700;
+            margin-bottom: 1rem; /* 16px */
+            padding-bottom: 0.5rem; /* 8px */
+            border-bottom: 2px solid #3b82f6; /* blue-500 */
+            color: #1e3a8a; /* blue-900 */
+        }
+        .content-section h3 {
+            font-size: 1.25rem; /* 20px */
+            font-weight: 600;
+            margin-top: 1.5rem; /* 24px */
+            margin-bottom: 0.75rem; /* 12px */
+            color: #1e40af; /* blue-800 */
+        }
+        .content-section p, .content-section ul, .content-section ol {
+            margin-bottom: 1rem; /* 16px */
+            line-height: 1.75;
+            color: #374151; /* gray-700 */
+        }
+        .content-section ul {
+            list-style-type: disc;
+            margin-left: 1.5rem; /* 24px */
+        }
+        .content-section ol {
+            list-style-type: decimal;
+            margin-left: 1.5rem; /* 24px */
+        }
+        .content-section strong {
+            color: #111827; /* gray-900 */
+        }
+        .card {
+            background-color: white;
+            border-radius: 0.75rem; /* 12px */
+            padding: 1.5rem; /* 24px */
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+            margin-bottom: 1.5rem; /* 24px */
+        }
+        .nav-link {
+            padding: 0.5rem 1rem;
+            border-radius: 0.375rem; /* 6px */
+            transition: background-color 0.3s, color 0.3s;
+        }
+        .nav-link:hover {
+            background-color: #eff6ff; /* blue-50 */
+            color: #1d4ed8; /* blue-700 */
+        }
+        .active-nav-link {
+            background-color: #3b82f6; /* blue-500 */
+            color: white;
+        }
+        .highlight {
+            background-color: #e0f2fe; /* light blue */
+            padding: 0.25rem 0.5rem;
+            border-radius: 0.25rem;
+            font-weight: 600;
+        }
+        /* Style untuk tombol kembali ke atas */
+        #scrollTopBtn {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            background-color: #3b82f6; /* blue-500 */
+            color: white;
+            border: none;
+            border-radius: 50%;
+            width: 50px;
+            height: 50px;
+            font-size: 24px;
+            cursor: pointer;
+            display: none; /* Sembunyikan secara default */
+            box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+            z-index: 1000;
+        }
+        #scrollTopBtn:hover {
+            background-color: #2563eb; /* blue-600 */
+        }
+    </style>
+</head>
+<body class="bg-gray-100 text-gray-800">
+
+    <header class="bg-blue-700 text-white p-6 shadow-md">
+        <div class="container mx-auto max-w-5xl text-center">
+            <h1 class="text-3xl md:text-4xl font-bold">Materi Fisika Kelas 10</h1>
+            <p class="text-lg md:text-xl mt-1">Energi dan Pemanasan Global (Kurikulum Merdeka)</p>
+        </div>
+    </header>
+
+    <nav class="bg-white shadow-md sticky top-0 z-50">
+        <div class="container mx-auto max-w-5xl px-4">
+            <ul class="flex flex-wrap justify-center md:justify-start space-x-2 md:space-x-4 py-3 text-sm md:text-base">
+                <li><a href="#energi" class="nav-link">Energi</a></li>
+                <li><a href="#bentuk-energi" class="nav-link">Bentuk Energi</a></li>
+                <li><a href="#sumber-energi" class="nav-link">Sumber Energi</a></li>
+                <li><a href="#transformasi-energi" class="nav-link">Transformasi Energi</a></li>
+                <li><a href="#hukum-kekekalan-energi" class="nav-link">Hukum Kekekalan Energi</a></li>
+                <li><a href="#energi-terbarukan" class="nav-link">Energi Terbarukan</a></li>
+                <li><a href="#pemanasan-global" class="nav-link">Pemanasan Global</a></li>
+                <li><a href="#penyebab-pemanasan-global" class="nav-link">Penyebab</a></li>
+                <li><a href="#dampak-pemanasan-global" class="nav-link">Dampak</a></li>
+                <li><a href="#upaya-mengatasi-pemanasan-global" class="nav-link">Upaya Mengatasi</a></li>
+                 <li><a href="#kuis" class="nav-link">Kuis Singkat</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main class="container mx-auto max-w-5xl p-4 md:p-6 content-section">
+
+        <section id="energi" class="card">
+            <h2>Energi</h2>
+            <p><strong>Energi</strong> adalah kemampuan untuk melakukan usaha atau kerja. Energi tidak dapat diciptakan atau dimusnahkan, tetapi dapat berubah dari satu bentuk ke bentuk lainnya. Satuan internasional (SI) untuk energi adalah Joule (J).</p>
+            <p>Dalam kehidupan sehari-hari, energi sangat penting untuk berbagai aktivitas, mulai dari menggerakkan tubuh kita, menyalakan lampu, hingga menjalankan mesin-mesin industri.</p>
+            <div class="my-4 p-4 border border-gray-300 rounded-md text-center bg-gray-50">
+                <p class="text-gray-500">[ Ilustrasi konsep dasar energi, misal: orang mendorong benda atau lampu menyala ]</p>
+            </div>
+        </section>
+
+        <section id="bentuk-energi" class="card">
+            <h3>Bentuk-Bentuk Energi</h3>
+            <p>Energi ada dalam berbagai bentuk, di antaranya:</p>
+            <ul>
+                <li><strong>Energi Kinetik:</strong> Energi yang dimiliki oleh benda karena gerakannya. Contoh: mobil yang bergerak, air mengalir. Rumus: <span class="highlight">EK = ½ mv²</span> (m = massa, v = kecepatan).</li>
+                <li><strong>Energi Potensial:</strong> Energi yang dimiliki benda karena posisi atau kondisinya.
+                    <ul>
+                        <li><strong>Energi Potensial Gravitasi:</strong> Energi karena ketinggian benda. Contoh: buah di pohon, air di bendungan. Rumus: <span class="highlight">EP = mgh</span> (m = massa, g = percepatan gravitasi, h = ketinggian).</li>
+                        <li><strong>Energi Potensial Elastis:</strong> Energi karena sifat elastisitas benda. Contoh: pegas yang diregangkan, karet ketapel. Rumus: <span class="highlight">EP = ½ kx²</span> (k = konstanta pegas, x = perubahan panjang).</li>
+                    </ul>
+                </li>
+                <li><strong>Energi Mekanik:</strong> Jumlah total energi kinetik dan energi potensial suatu benda. Rumus: <span class="highlight">EM = EK + EP</span>.</li>
+                <li><strong>Energi Termal (Panas):</strong> Energi yang berkaitan dengan suhu suatu benda, berasal dari gerakan partikel-partikel di dalamnya. Contoh: panas matahari, api.</li>
+                <li><strong>Energi Kimia:</strong> Energi yang tersimpan dalam ikatan kimia antar atom dan molekul. Contoh: makanan, bahan bakar fosil, baterai.</li>
+                <li><strong>Energi Listrik:</strong> Energi yang dihasilkan oleh aliran muatan listrik (elektron). Contoh: listrik PLN, petir.</li>
+                <li><strong>Energi Nuklir:</strong> Energi yang tersimpan dalam inti atom, dilepaskan melalui reaksi nuklir (fisi atau fusi). Contoh: Pembangkit Listrik Tenaga Nuklir (PLTN), bom atom.</li>
+                <li><strong>Energi Cahaya:</strong> Energi yang dipancarkan dalam bentuk gelombang elektromagnetik yang dapat dilihat mata. Contoh: cahaya matahari, lampu.</li>
+                <li><strong>Energi Bunyi:</strong> Energi yang merambat sebagai gelombang melalui medium. Contoh: suara musik, percakapan.</li>
+            </ul>
+        </section>
+
+        <section id="sumber-energi" class="card">
+            <h3>Sumber-Sumber Energi</h3>
+            <p>Sumber energi adalah segala sesuatu yang dapat menghasilkan energi. Secara umum, sumber energi dibagi menjadi dua kategori:</p>
+            <ol>
+                <li>
+                    <strong>Sumber Energi Tak Terbarukan (Non-Renewable):</strong> Sumber energi yang jumlahnya terbatas di alam dan tidak dapat diperbarui dalam waktu singkat. Penggunaannya berlebihan dapat menyebabkan kelangkaan.
+                    <ul>
+                        <li><strong>Minyak Bumi:</strong> Digunakan untuk bahan bakar kendaraan, industri.</li>
+                        <li><strong>Gas Alam:</strong> Digunakan untuk memasak, pembangkit listrik.</li>
+                        <li><strong>Batu Bara:</strong> Digunakan untuk pembangkit listrik, industri.</li>
+                        <li><strong>Nuklir (Uranium):</strong> Digunakan di PLTN.</li>
+                    </ul>
+                </li>
+                <li>
+                    <strong>Sumber Energi Terbarukan (Renewable):</strong> Sumber energi yang tersedia melimpah di alam dan dapat diperbarui secara terus-menerus atau dalam waktu relatif singkat. Umumnya lebih ramah lingkungan.
+                    <ul>
+                        <li><strong>Matahari (Surya):</strong> Energi panas dan cahaya matahari, digunakan untuk panel surya.</li>
+                        <li><strong>Angin:</strong> Digunakan untuk kincir angin pembangkit listrik.</li>
+                        <li><strong>Air (Hidro):</strong> Aliran air sungai atau ombak laut, digunakan untuk Pembangkit Listrik Tenaga Air (PLTA).</li>
+                        <li><strong>Panas Bumi (Geotermal):</strong> Panas dari dalam bumi, digunakan untuk Pembangkit Listrik Tenaga Panas Bumi (PLTP).</li>
+                        <li><strong>Biomassa:</strong> Bahan organik dari tumbuhan atau hewan, seperti kayu bakar, biogas.</li>
+                        <li><strong>Gelombang Laut:</strong> Energi dari gerakan gelombang laut.</li>
+                        <li><strong>Pasang Surut Air Laut:</strong> Energi dari naik turunnya permukaan air laut.</li>
+                    </ul>
+                </li>
+            </ol>
+            <div class="my-4 p-4 border border-gray-300 rounded-md text-center bg-gray-50">
+                <p class="text-gray-500">[ Ilustrasi perbandingan sumber energi terbarukan (misal: panel surya, kincir angin) dan tak terbarukan (misal: kilang minyak, tambang batu bara) ]</p>
+            </div>
+        </section>
+
+        <section id="transformasi-energi" class="card">
+            <h3>Transformasi Energi</h3>
+            <p>Transformasi energi adalah perubahan bentuk energi dari satu jenis ke jenis lainnya. Hampir semua aktivitas dan fenomena alam melibatkan transformasi energi.</p>
+            <p>Contoh transformasi energi:</p>
+            <ul>
+                <li><strong>Panel Surya:</strong> Energi cahaya matahari → Energi listrik.</li>
+                <li><strong>Lampu:</strong> Energi listrik → Energi cahaya dan Energi panas.</li>
+                <li><strong>Manusia Makan:</strong> Energi kimia (makanan) → Energi kinetik (gerak) dan Energi panas (suhu tubuh).</li>
+                <li><strong>Pembangkit Listrik Tenaga Air (PLTA):</strong> Energi potensial air → Energi kinetik air → Energi mekanik (turbin) → Energi listrik (generator).</li>
+                <li><strong>Kendaraan Bermotor:</strong> Energi kimia (bahan bakar) → Energi termal → Energi mekanik (gerak).</li>
+            </ul>
+            <p>Memahami transformasi energi penting untuk merancang teknologi yang efisien dan memanfaatkan sumber daya energi secara optimal.</p>
+        </section>
+
+        <section id="hukum-kekekalan-energi" class="card">
+            <h3>Hukum Kekekalan Energi</h3>
+            <p>Hukum Kekekalan Energi, juga dikenal sebagai Hukum Termodinamika Pertama, menyatakan bahwa:</p>
+            <p class="italic text-center font-semibold text-blue-700 text-lg p-3 bg-blue-50 rounded-md">"Energi tidak dapat diciptakan maupun dimusnahkan, tetapi hanya dapat diubah dari satu bentuk ke bentuk lainnya."</p>
+            <p>Artinya, jumlah total energi dalam suatu sistem terisolasi akan selalu tetap konstan. Meskipun energi berubah bentuk, totalnya tidak berkurang atau bertambah.</p>
+            <p>Contoh penerapan:</p>
+            <ul>
+                <li>Pada bola yang jatuh bebas, energi potensialnya berkurang, tetapi energi kinetiknya bertambah. Energi mekanik totalnya (jika gesekan udara diabaikan) tetap konstan.</li>
+                <li>Dalam pembangkit listrik, energi dari sumber primer (misalnya batu bara) diubah menjadi energi listrik, dengan sebagian energi terbuang sebagai panas. Total energi input sama dengan total energi output (termasuk yang terbuang).</li>
+            </ul>
+        </section>
+
+        <section id="energi-terbarukan" class="card">
+            <h3>Energi Terbarukan: Solusi Masa Depan</h3>
+            <p>Energi terbarukan adalah energi yang berasal dari sumber daya alam yang dapat pulih secara alami dan berkelanjutan. Penggunaan energi terbarukan menjadi sangat penting untuk mengurangi ketergantungan pada bahan bakar fosil dan mengatasi masalah perubahan iklim.</p>
+            <p>Beberapa jenis energi terbarukan yang utama:</p>
+            <ul>
+                <li><strong>Energi Surya:</strong> Memanfaatkan radiasi matahari. Teknologi utama adalah panel fotovoltaik (PV) yang mengubah cahaya matahari langsung menjadi listrik, dan sistem termal surya yang menggunakan panas matahari untuk memanaskan air atau menghasilkan uap untuk turbin.</li>
+                <li><strong>Energi Angin:</strong> Memanfaatkan kekuatan angin untuk memutar turbin angin yang terhubung ke generator untuk menghasilkan listrik.</li>
+                <li><strong>Energi Air (Hidroenergi):</strong> Memanfaatkan energi dari gerakan air, seperti aliran sungai (PLTA) atau gelombang laut dan pasang surut.</li>
+                <li><strong>Energi Panas Bumi (Geotermal):</strong> Memanfaatkan panas dari inti bumi. Uap atau air panas dari dalam bumi digunakan untuk memutar turbin.</li>
+                <li><strong>Energi Biomassa:</strong> Berasal dari bahan organik seperti tanaman, limbah pertanian, atau kotoran hewan. Dapat dibakar langsung untuk menghasilkan panas atau diubah menjadi biofuel (seperti bioetanol dan biodiesel) atau biogas.</li>
+            </ul>
+            <p><strong>Keuntungan Energi Terbarukan:</strong></p>
+            <ul>
+                <li>Ramah lingkungan (emisi karbon rendah).</li>
+                <li>Sumber tidak terbatas (berkelanjutan).</li>
+                <li>Mengurangi ketergantungan pada impor bahan bakar fosil.</li>
+                <li>Menciptakan lapangan kerja baru di sektor energi hijau.</li>
+            </ul>
+            <p><strong>Tantangan Energi Terbarukan:</strong></p>
+            <ul>
+                <li>Biaya investasi awal yang terkadang tinggi.</li>
+                <li>Intermitensi (ketersediaan sumber tidak selalu konstan, misal matahari dan angin).</li>
+                <li>Membutuhkan lahan yang luas (misal untuk ladang surya atau angin).</li>
+                <li>Teknologi penyimpanan energi (baterai) masih perlu dikembangkan lebih lanjut.</li>
+            </ul>
+        </section>
+
+        <section id="pemanasan-global" class="card">
+            <h2>Pemanasan Global (Global Warming)</h2>
+            <p><strong>Pemanasan Global</strong> adalah fenomena meningkatnya suhu rata-rata atmosfer, laut, dan daratan Bumi secara bertahap. Fenomena ini disebabkan oleh peningkatan konsentrasi gas rumah kaca di atmosfer yang sebagian besar diakibatkan oleh aktivitas manusia.</p>
+            <p>Pemanasan global merupakan salah satu isu lingkungan paling mendesak yang dihadapi dunia saat ini karena dampaknya yang luas dan berpotensi merusak.</p>
+             <div class="my-4 p-4 border border-gray-300 rounded-md text-center bg-gray-50">
+                <p class="text-gray-500">[ Ilustrasi grafik kenaikan suhu global atau bumi yang tampak lebih panas ]</p>
+            </div>
+        </section>
+
+        <section id="penyebab-pemanasan-global" class="card">
+            <h3>Penyebab Pemanasan Global</h3>
+            <p>Penyebab utama pemanasan global adalah <span class="highlight">Efek Rumah Kaca</span> yang berlebihan. Berikut penjelasannya:</p>
+            <ol>
+                <li>
+                    <strong>Efek Rumah Kaca (Greenhouse Effect):</strong>
+                    <p>Secara alami, efek rumah kaca penting untuk menjaga suhu Bumi tetap hangat dan layak huni. Matahari memancarkan radiasi ke Bumi. Sebagian radiasi ini diserap Bumi dan menghangatkannya, sebagian lagi dipantulkan kembali ke angkasa. Gas-gas rumah kaca di atmosfer (seperti uap air, CO₂, CH₄, N₂O) menyerap sebagian radiasi inframerah yang dipantulkan Bumi, mencegahnya lolos ke angkasa dan memancarkannya kembali ke permukaan Bumi. Ini membuat suhu Bumi lebih hangat.</p>
+                    <p>Masalah timbul ketika konsentrasi gas rumah kaca meningkat akibat aktivitas manusia, menyebabkan terlalu banyak panas terperangkap.</p>
+                    <div class="my-4 p-4 border border-gray-300 rounded-md text-center bg-gray-50">
+                        <p class="text-gray-500">[ Diagram sederhana yang menjelaskan proses efek rumah kaca alami dan yang ditingkatkan ]</p>
+                    </div>
+                </li>
+                <li>
+                    <strong>Peningkatan Emisi Gas Rumah Kaca (GRK):</strong>
+                    <ul>
+                        <li><strong>Karbon Dioksida (CO₂):</strong> Sumber utama adalah pembakaran bahan bakar fosil (minyak, gas, batu bara) untuk transportasi, industri, dan pembangkit listrik; deforestasi (penebangan hutan) dan alih fungsi lahan.</li>
+                        <li><strong>Metana (CH₄):</strong> Dihasilkan dari pertanian (sawah, peternakan), tempat pembuangan sampah (dekomposisi organik), dan industri bahan bakar fosil. Metana memiliki potensi pemanasan global yang jauh lebih kuat daripada CO₂ dalam jangka pendek.</li>
+                        <li><strong>Dinitrogen Oksida (N₂O):</strong> Berasal dari penggunaan pupuk nitrogen dalam pertanian, pembakaran bahan bakar fosil, dan proses industri.</li>
+                        <li><strong>Gas-gas Fluorinasi (F-gases):</strong> Termasuk Hidrofluorokarbon (HFCs), Perfluorokarbon (PFCs), Sulfur Heksafluorida (SF₆). Digunakan dalam pendingin (AC, kulkas), aerosol, dan proses industri. Memiliki potensi pemanasan yang sangat tinggi.</li>
+                    </ul>
+                </li>
+                <li><strong>Deforestasi dan Kerusakan Hutan:</strong> Hutan berfungsi sebagai penyerap karbon (carbon sink). Penebangan hutan mengurangi kemampuan alam menyerap CO₂ dari atmosfer.</li>
+                <li><strong>Aktivitas Pertanian dan Peternakan:</strong> Penggunaan pupuk, emisi metana dari ternak, dan perubahan tata guna lahan berkontribusi pada emisi GRK.</li>
+                <li><strong>Limbah Industri dan Domestik:</strong> Proses industri tertentu dan dekomposisi sampah organik di TPA menghasilkan GRK.</li>
+            </ol>
+        </section>
+
+        <section id="dampak-pemanasan-global" class="card">
+            <h3>Dampak Pemanasan Global</h3>
+            <p>Pemanasan global menyebabkan perubahan iklim yang signifikan dan berdampak luas pada berbagai aspek kehidupan dan lingkungan:</p>
+            <ul>
+                <li><strong>Kenaikan Suhu Global:</strong> Suhu rata-rata permukaan Bumi meningkat, menyebabkan gelombang panas yang lebih sering dan intens.</li>
+                <li><strong>Perubahan Pola Curah Hujan:</strong> Beberapa wilayah mengalami curah hujan ekstrem dan banjir, sementara wilayah lain mengalami kekeringan panjang.</li>
+                <li><strong>Kenaikan Permukaan Air Laut:</strong> Disebabkan oleh mencairnya es di kutub dan gletser, serta pemuaian termal air laut. Mengancam wilayah pesisir dan pulau-pulau kecil.</li>
+                <li><strong>Cuaca Ekstrem:</strong> Peningkatan frekuensi dan intensitas badai, siklon, tornado, dan fenomena cuaca ekstrem lainnya.</li>
+                <li><strong>Gangguan Ekosistem dan Keanekaragaman Hayati:</strong> Banyak spesies tumbuhan dan hewan kesulitan beradaptasi, menyebabkan pergeseran habitat, kepunahan, dan kerusakan terumbu karang (pemutihan karang).</li>
+                <li><strong>Dampak pada Pertanian dan Ketahanan Pangan:</strong> Perubahan suhu dan pola hujan mengganggu siklus tanam, menurunkan produktivitas pertanian, dan mengancam ketahanan pangan.</li>
+                <li><strong>Masalah Kesehatan Manusia:</strong> Peningkatan penyakit terkait panas (heat stroke), penyebaran penyakit tular vektor (seperti malaria dan demam berdarah), dan masalah pernapasan akibat polusi udara yang memburuk.</li>
+                <li><strong>Krisis Air Bersih:</strong> Perubahan pola curah hujan dan pencairan gletser mempengaruhi ketersediaan sumber air bersih.</li>
+                <li><strong>Kerugian Ekonomi:</strong> Akibat bencana alam, kerusakan infrastruktur, penurunan produktivitas pertanian, dan biaya adaptasi.</li>
+            </ul>
+        </section>
+
+        <section id="upaya-mengatasi-pemanasan-global" class="card">
+            <h3>Upaya Mengatasi Pemanasan Global</h3>
+            <p>Mengatasi pemanasan global memerlukan upaya kolektif dari tingkat individu, masyarakat, nasional, hingga internasional. Upaya ini terbagi menjadi dua kategori utama: mitigasi dan adaptasi.</p>
+            <p><strong>Mitigasi (Mengurangi Emisi GRK):</strong></p>
+            <ul>
+                <li><strong>Transisi ke Energi Terbarukan:</strong> Mengurangi ketergantungan pada bahan bakar fosil dengan mengembangkan dan menggunakan energi surya, angin, hidro, geotermal, dll.</li>
+                <li><strong>Efisiensi Energi:</strong> Menggunakan energi secara lebih hemat dan efisien di rumah, transportasi, dan industri. Contoh: menggunakan peralatan hemat energi, transportasi publik, bangunan hijau.</li>
+                <li><strong>Pengurangan Deforestasi dan Reboisasi/Aforestasi:</strong> Melindungi hutan yang ada dan menanam kembali hutan untuk meningkatkan penyerapan CO₂.</li>
+                <li><strong>Pertanian Berkelanjutan:</strong> Mengurangi emisi dari sektor pertanian melalui praktik seperti pengelolaan pupuk yang lebih baik, pengurangan emisi metana dari ternak.</li>
+                <li><strong>Pengelolaan Limbah yang Baik:</strong> Mengurangi sampah, daur ulang, dan pengelolaan TPA yang lebih baik untuk mengurangi emisi metana.</li>
+                <li><strong>Pengembangan Teknologi Rendah Karbon:</strong> Inovasi dalam teknologi penangkapan dan penyimpanan karbon (CCS), kendaraan listrik, dll.</li>
+                <li><strong>Kebijakan Pemerintah:</strong> Penetapan target pengurangan emisi, pajak karbon, insentif untuk energi terbarukan, dan regulasi lingkungan.</li>
+                <li><strong>Perjanjian Internasional:</strong> Kerjasama antar negara seperti Perjanjian Paris untuk membatasi kenaikan suhu global.</li>
+            </ul>
+            <p><strong>Adaptasi (Menyesuaikan Diri dengan Dampak):</strong></p>
+            <ul>
+                <li><strong>Pembangunan Infrastruktur Tahan Iklim:</strong> Membangun tanggul laut, sistem drainase yang lebih baik, rumah tahan bencana.</li>
+                <li><strong>Diversifikasi Pertanian:</strong> Menanam varietas tanaman yang lebih tahan terhadap kekeringan atau banjir.</li>
+                <li><strong>Sistem Peringatan Dini Bencana:</strong> Untuk badai, banjir, dan kekeringan.</li>
+                <li><strong>Pengelolaan Sumber Daya Air yang Lebih Baik:</strong> Konservasi air, pembangunan waduk.</li>
+                <li><strong>Peningkatan Kesadaran dan Pendidikan Masyarakat:</strong> Tentang dampak perubahan iklim dan cara beradaptasi.</li>
+            </ul>
+            <p><strong>Apa yang Bisa Kamu Lakukan (Sebagai Pelajar)?</strong></p>
+            <ul>
+                <li>Hemat energi listrik: matikan lampu dan peralatan elektronik jika tidak digunakan.</li>
+                <li>Gunakan transportasi publik, bersepeda, atau berjalan kaki jika memungkinkan.</li>
+                <li>Kurangi penggunaan plastik sekali pakai.</li>
+                <li>Lakukan daur ulang sampah.</li>
+                <li>Tanam pohon atau ikut serta dalam kegiatan penghijauan.</li>
+                <li>Pelajari lebih lanjut tentang isu pemanasan global dan bagikan pengetahuanmu kepada orang lain.</li>
+            </ul>
+        </section>
+
+        <section id="kuis" class="card">
+            <h2>Kuis Singkat</h2>
+            <p>Uji pemahamanmu tentang materi Energi dan Pemanasan Global!</p>
+            <div id="quiz-container" class="space-y-6">
+                </div>
+            <button id="submitQuiz" class="mt-6 bg-blue-600 hover:bg-blue-700 text-white font-semibold py-2 px-4 rounded-lg shadow-md transition duration-150 ease-in-out">
+                Kirim Jawaban
+            </button>
+            <div id="quizResult" class="mt-4 p-4 rounded-md text-lg"></div>
+        </section>
+
+    </main>
+
+    <footer class="bg-blue-800 text-white text-center p-6 mt-8">
+        <p>&copy; <span id="currentYear"></span> Materi Fisika Kelas 10. Dibuat untuk Tujuan Edukasi.</p>
+    </footer>
+
+    <button id="scrollTopBtn" title="Kembali ke atas">
+        &uarr;
+    </button>
+
+    <script>
+        // Script untuk tahun di footer
+        document.getElementById('currentYear').textContent = new Date().getFullYear();
+
+        // Script untuk navigasi aktif
+        const sections = document.querySelectorAll('main section');
+        const navLinks = document.querySelectorAll('nav ul li a');
+
+        window.addEventListener('scroll', () => {
+            let current = '';
+            sections.forEach(section => {
+                const sectionTop = section.offsetTop;
+                if (pageYOffset >= sectionTop - 100) { // Adjusted offset for better accuracy
+                    current = section.getAttribute('id');
+                }
+            });
+
+            navLinks.forEach(link => {
+                link.classList.remove('active-nav-link');
+                if (link.getAttribute('href').substring(1) === current) {
+                    link.classList.add('active-nav-link');
+                }
+            });
+        });
+
+        // Script untuk tombol kembali ke atas
+        const scrollTopBtn = document.getElementById('scrollTopBtn');
+
+        window.onscroll = function() {
+            if (document.body.scrollTop > 100 || document.documentElement.scrollTop > 100) {
+                scrollTopBtn.style.display = "block";
+            } else {
+                scrollTopBtn.style.display = "none";
+            }
+        };
+
+        scrollTopBtn.addEventListener('click', function() {
+            document.body.scrollTop = 0; // Untuk Safari
+            document.documentElement.scrollTop = 0; // Untuk Chrome, Firefox, IE, dan Opera
+        });
+
+        // Data Kuis
+        const quizData = [
+            {
+                question: "Energi yang dimiliki benda karena gerakannya disebut...",
+                options: ["Energi Potensial", "Energi Kinetik", "Energi Kimia", "Energi Termal"],
+                answer: "Energi Kinetik"
+            },
+            {
+                question: "Berikut ini yang BUKAN merupakan sumber energi terbarukan adalah...",
+                options: ["Matahari", "Angin", "Batu Bara", "Air"],
+                answer: "Batu Bara"
+            },
+            {
+                question: "Hukum Kekekalan Energi menyatakan bahwa energi...",
+                options: ["Dapat diciptakan", "Dapat dimusnahkan", "Tidak dapat berubah bentuk", "Tidak dapat diciptakan atau dimusnahkan, hanya berubah bentuk"],
+                answer: "Tidak dapat diciptakan atau dimusnahkan, hanya berubah bentuk"
+            },
+            {
+                question: "Gas rumah kaca utama yang paling banyak berkontribusi terhadap pemanasan global akibat aktivitas manusia adalah...",
+                options: ["Oksigen (O₂)", "Metana (CH₄)", "Karbon Dioksida (CO₂)", "Nitrogen (N₂)"],
+                answer: "Karbon Dioksida (CO₂)"
+            },
+            {
+                question: "Salah satu dampak utama pemanasan global adalah...",
+                options: ["Penurunan suhu global", "Penurunan permukaan air laut", "Kenaikan permukaan air laut", "Peningkatan lapisan ozon"],
+                answer: "Kenaikan permukaan air laut"
+            }
+        ];
+
+        const quizContainer = document.getElementById('quiz-container');
+        const submitButton = document.getElementById('submitQuiz');
+        const quizResult = document.getElementById('quizResult');
+
+        function loadQuiz() {
+            quizData.forEach((q, index) => {
+                const questionDiv = document.createElement('div');
+                questionDiv.classList.add('p-4', 'bg-gray-50', 'rounded-lg', 'shadow');
+                
+                const questionTitle = document.createElement('p');
+                questionTitle.classList.add('font-semibold', 'mb-2', 'text-gray-700');
+                questionTitle.textContent = `${index + 1}. ${q.question}`;
+                questionDiv.appendChild(questionTitle);
+
+                const optionsDiv = document.createElement('div');
+                optionsDiv.classList.add('space-y-1');
+                q.options.forEach(option => {
+                    const label = document.createElement('label');
+                    label.classList.add('flex', 'items-center', 'p-2', 'rounded-md', 'hover:bg-gray-200', 'cursor-pointer', 'transition-colors');
+                    
+                    const input = document.createElement('input');
+                    input.type = 'radio';
+                    input.name = `question${index}`;
+                    input.value = option;
+                    input.classList.add('mr-2', 'h-4', 'w-4', 'text-blue-600', 'border-gray-300', 'focus:ring-blue-500');
+                    
+                    label.appendChild(input);
+                    label.appendChild(document.createTextNode(option));
+                    optionsDiv.appendChild(label);
+                });
+                questionDiv.appendChild(optionsDiv);
+                quizContainer.appendChild(questionDiv);
+            });
+        }
+
+        submitButton.addEventListener('click', () => {
+            let score = 0;
+            quizData.forEach((q, index) => {
+                const selectedOption = document.querySelector(`input[name="question${index}"]:checked`);
+                if (selectedOption && selectedOption.value === q.answer) {
+                    score++;
+                }
+            });
+            quizResult.textContent = `Skor Anda: ${score} dari ${quizData.length} soal.`;
+            if (score === quizData.length) {
+                quizResult.className = 'mt-4 p-4 rounded-md text-lg bg-green-100 text-green-700';
+                quizResult.textContent += " Selamat, pemahaman Anda sangat baik!";
+            } else if (score >= quizData.length / 2) {
+                quizResult.className = 'mt-4 p-4 rounded-md text-lg bg-yellow-100 text-yellow-700';
+                quizResult.textContent += " Bagus! Terus tingkatkan pemahaman Anda.";
+            } else {
+                quizResult.className = 'mt-4 p-4 rounded-md text-lg bg-red-100 text-red-700';
+                quizResult.textContent += " Jangan menyerah, coba pelajari lagi materinya ya!";
+            }
+        });
+
+        // Muat kuis saat halaman dimuat
+        loadQuiz();
+
+    </script>
+
+</body>
+</html>
